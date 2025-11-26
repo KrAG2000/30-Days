@@ -39,6 +39,10 @@ public:
             EL_graph.push_back({nodeBegin, nodeEnd});
         }
     }
+
+    void DFS (int node, vector<bool>& visited, vector<vector<int>>& AL) {
+        // Understood. Will continue implementing tomorrow!
+    }
 };
 
 int main() {
